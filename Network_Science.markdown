@@ -332,6 +332,17 @@ permalink: /teaching/network-science/
            </div>
        </div> 
        -->
+       <h3> Guest Seminars </h3>
+       <h5> </h5>  
+       <div class="nested-accordion">
+           <button class="nested-accordion-button">Alessandro Bellina - Signed Networks &#9662;</button>
+           <div class="nested-accordion-content">
+               <h4>Slides</h4>
+                   <ul>
+                       <li><a href="/files/network_science_26/files/lezione_balance_v1.pdf">Slides on signed networks</a></li>
+                   </ul>
+           </div>
+       </div>
        <h3> Coding Sessions </h3>
        <h5> </h5>  
        <div class="nested-accordion">
