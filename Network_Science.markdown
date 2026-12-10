@@ -205,6 +205,10 @@ permalink: /teaching/network-science/
                    	<li><a href="https://snap.stanford.edu/class/cs224w-readings/granovetter73weakties.pdf">The Strength of Weak Ties. M. S. Granovetter (1973)</a></li>
                    	<li><a href="https://www.pnas.org/doi/abs/10.1073/pnas.0610245104">Structure and tie strengths in mobile communication networks. J. P. Onnela et al. (2007)</a></li>
                    </ul>
+               <h4>Game</h4>
+                   <ul>
+                       	<li><a href="/files/network_science_26/game/level6.html">Level 6: Community detection</a></li>
+                   </ul>
            </div>
        </div>
        <!--
@@ -382,7 +386,6 @@ permalink: /teaching/network-science/
                    </ul>
           </div>
        </div>
-       <!--
        <div class="nested-accordion">
            <button class="nested-accordion-button">Coding Session 4 &#9662;</button>
            <div class="nested-accordion-content">
@@ -399,7 +402,6 @@ permalink: /teaching/network-science/
                    </ul>
           </div>
        </div>
-       -->
        <!--
        <div class="nested-accordion">
            <button class="nested-accordion-button">Coding Session 5 &#9662;</button>
