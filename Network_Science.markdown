@@ -226,9 +226,12 @@ permalink: /teaching/network-science/
                    	<li><a href="https://moodle2.units.it/pluginfile.php/322538/mod_resource/content/1/Barrat_et_al_2008_Dynamical_Processes_on_Complex_Networks.pdf">Dynamical processes on complex networks. A. Barrat, M. Barthelemy, A. Vespignani (2008). Chapter 9. </a></li>
                    	<li>How Behavior Spreads: The Science of Complex Contagions. D. Centola (2018). Chapter 3 and 4. Look for the book in the library or on libgen using a VPN :) </li>
                    </ul>
+               <h4>Game</h4>
+                   <ul>
+                       	<li><a href="/files/network_science_26/game/level7.html">Level 7: Spreading</a></li>
+                   </ul>
            </div>
        </div>
-       <!--
        <div class="nested-accordion">
            <button class="nested-accordion-button">Seminar 8 &#9662;</button>
            <div class="nested-accordion-content">
@@ -245,7 +248,6 @@ permalink: /teaching/network-science/
                    </ul>
            </div>
        </div>
-       -->
        <!--
        <div class="nested-accordion">
            <button class="nested-accordion-button">Seminar 9 &#9662;</button>
