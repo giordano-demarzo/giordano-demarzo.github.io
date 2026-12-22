@@ -402,7 +402,6 @@ permalink: /teaching/network-science/
                    </ul>
           </div>
        </div>
-       <!--
        <div class="nested-accordion">
            <button class="nested-accordion-button">Coding Session 5 &#9662;</button>
            <div class="nested-accordion-content">
@@ -420,7 +419,6 @@ permalink: /teaching/network-science/
                    </ul>
           </div>
        </div>
-       -->
        <!--
        <div class="nested-accordion">
            <button class="nested-accordion-button">Coding Session 6 &#9662;</button>
